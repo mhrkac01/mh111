@@ -6,7 +6,7 @@ namespace mh111
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello World!vcvcv");
+            Console.WriteLine("Novo");
         }
     }
 }
